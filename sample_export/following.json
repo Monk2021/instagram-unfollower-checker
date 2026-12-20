@@ -1,0 +1,81 @@
+{
+  "relationships_following": [
+    {
+      "title": "",
+      "media_list_data": [],
+      "string_list_data": [
+        {
+          "href": "https://www.instagram.com/bob_builds",
+          "value": "bob_builds",
+          "timestamp": 1700000000
+        }
+      ]
+    },
+    {
+      "title": "",
+      "media_list_data": [],
+      "string_list_data": [
+        {
+          "href": "https://www.instagram.com/carol_codes",
+          "value": "carol_codes",
+          "timestamp": 1700086400
+        }
+      ]
+    },
+    {
+      "title": "",
+      "media_list_data": [],
+      "string_list_data": [
+        {
+          "href": "https://www.instagram.com/erin_eats",
+          "value": "erin_eats",
+          "timestamp": 1700172800
+        }
+      ]
+    },
+    {
+      "title": "",
+      "media_list_data": [],
+      "string_list_data": [
+        {
+          "href": "https://www.instagram.com/frank_films",
+          "value": "frank_films",
+          "timestamp": 1700259200
+        }
+      ]
+    },
+    {
+      "title": "",
+      "media_list_data": [],
+      "string_list_data": [
+        {
+          "href": "https://www.instagram.com/ivan_invents",
+          "value": "ivan_invents",
+          "timestamp": 1700345600
+        }
+      ]
+    },
+    {
+      "title": "",
+      "media_list_data": [],
+      "string_list_data": [
+        {
+          "href": "https://www.instagram.com/judy_jogs",
+          "value": "judy_jogs",
+          "timestamp": 1700432000
+        }
+      ]
+    },
+    {
+      "title": "",
+      "media_list_data": [],
+      "string_list_data": [
+        {
+          "href": "https://www.instagram.com/karl_kicks",
+          "value": "karl_kicks",
+          "timestamp": 1700518400
+        }
+      ]
+    }
+  ]
+}

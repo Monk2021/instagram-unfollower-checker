@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "instagram-unfollower-checker"
+version = "1.0.0"
+description = "Privacy-first Instagram unfollower checker using only the official data export. No scraping, no login, no API."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Dhruv Yadav" }]
+dependencies = []
+
+[project.scripts]
+instagram-unfollower-checker = "instagram_unfollower_checker.cli:main"
+
+[tool.setuptools]
+packages = ["instagram_unfollower_checker"]

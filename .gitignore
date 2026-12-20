@@ -1,0 +1,24 @@
+# Personal data — never commit your real Instagram export or snapshots
+snapshots/
+*.db
+instagram-*/
+*export*/
+!sample_export/
+followers_*.json
+following.json
+!sample_export/followers_1.json
+!sample_export/following.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
